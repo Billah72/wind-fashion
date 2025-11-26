@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wind Fashion</title>
+    <link rel="stylesheet" href="style/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5/themes.css" rel="stylesheet" type="text/css" />
+</head>
+
+<body>
+    <header>
+        <div class="relative bg-[url('assets/unsplash_xDsq3u3ZUqc.png')] bg-cover bg-center min-h-screen">
+
+            <!-- NAVBAR -->
+            <div class="container mx-auto px-4 md:px-6 py-6">
+                <div class="flex items-center justify-between">
+
+                    <!-- logo -->
+                    <div class="flex items-center gap-3">
+                        <img src="assets/–.png" alt="logo" class="h-10 w-10 object-contain">
+                        <h2 class="font-bold text-xl md:text-2xl text-white">WindFashion</h2>
+                    </div>
+
+                    <!-- desktop menu -->
+                    <nav class="hidden md:flex items-center gap-8">
+                        <ul class="flex gap-6 items-center">
+                            <li><a class="text-white text-base md:text-lg" href="#">Men</a></li>
+                            <li><a class="text-white text-base md:text-lg" href="#">Women</a></li>
+                            <li><a class="text-white text-base md:text-lg" href="#">Teen</a></li>
+                            <li><a class="text-white text-base md:text-lg" href="#">Collection</a></li>
+                            <li><a class="text-white text-base md:text-lg" href="#">Trends</a></li>
+                        </ul>
+                    </nav>
+
+                    <!-- actions (desktop) -->
+                    <div class="hidden md:flex items-center gap-3">
+                        <button
+                            class="w-[110px] h-11 text-sm md:w-[120px] md:h-[57px] text-white font-medium border border-[#E25353] rounded-md bg-transparent">
+                            Login
+                        </button>
+                        <button
+                            class="w-[110px] h-11 text-sm md:w-[120px] md:h-[57px] text-white font-medium rounded-md bg-gradient-to-r from-[#760207] to-[#1E0404]">
+                            Signup
+                        </button>
+                    </div>
+
+                    <!-- mobile: checkbox (peer) + label as hamburger -->
+                    <div class="md:hidden">
+                        <!-- hidden checkbox to control menu -->
+                        <input id="menu-toggle" type="checkbox" class="peer hidden" />
+
+                        <!-- hamburger button -->
+                        <label for="menu-toggle"
+                            class="p-2 rounded-md border border-white/40 text-white inline-flex items-center cursor-pointer">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M4 6h16M4 12h16M4 18h16"></path>
+                            </svg>
+                        </label>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- mobile menu (CSS-only toggle using peer-checked) -->
+            <div class="px-4 md:hidden">
+                <!-- hidden by default, show when checkbox (peer) is checked -->
+                <div class="hidden peer-checked:block bg-black/40 rounded-b-lg mt-2">
+                    <ul class="flex flex-col gap-2 text-white p-4">
+                        <li><a href="#" class="block py-2">Men</a></li>
+                        <li><a href="#" class="block py-2">Women</a></li>
+                        <li><a href="#" class="block py-2">Teen</a></li>
+                        <li><a href="#" class="block py-2">Collection</a></li>
+                        <li><a href="#" class="block py-2">Trends</a></li>
+                        <li class="pt-2 flex gap-2">
+                            <button class="flex-1 py-2 rounded-md border border-[#E25353] text-white">Login</button>
+                            <button
+                                class="flex-1 py-2 rounded-md bg-gradient-to-r from-[#760207] to-[#1E0404] text-white">Signup</button>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- HERO (responsive, no JS) -->
+            <div
+                class="absolute inset-0 bg-gradient-to-b from-black/40 via-transparent to-black/20 pointer-events-none">
+            </div>
+
+            <div class="container mx-auto px-4 md:px-6 relative z-10">
+                <div class="pt-24 md:pt-32 lg:pt-40">
+                    <div class="max-w-3xl">
+                        <div class="flex items-center gap-3 mb-3">
+                            <h3 class="text-lg md:text-xl text-white">Shop With</h3>
+                            <div class="w-12 h-[2px] bg-white/60"></div>
+                        </div>
+
+                        <h1
+                            class="font-normal text-4xl sm:text-5xl md:text-6xl lg:text-[110px] leading-tight text-white tracking-tight">
+                            Fashion's
+                        </h1>
+                        <h1
+                            class="font-normal text-4xl sm:text-5xl md:text-6xl lg:text-[110px] leading-tight text-white/90 tracking-tight mb-6">
+                            style
+                        </h1>
+
+                        <div class="mt-4">
+                            <button
+                                class="w-full sm:w-auto px-6 py-4 text-lg sm:text-2xl rounded-md bg-black text-white border border-black shadow-md">
+                                SHOP NOW
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </header>
+
+    <!-- main section start -->
+    <main class="bg-[linear-gradient(180deg,rgba(213,19,5,0.23),rgba(82,32,5,0.46)_88%)]">
+        <!-- new  Collection title-->
+        <div class="container mx-auto py-12 ">
+            <h1 class="text-4xl font-semibold text-black text-center">
+                New Collection
+            </h1>
+            <p class="pt-2 text-[rgba(0, 0, 0, 1);] text-xl font-normal text-center ">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+            </p>
+        </div>
+
+        <!-- responsive new collection grid -->
+        <div class="container mx-auto px-4 pb-12">
+            <!-- grid: 1 col on xs, 2 on md, 3 on lg -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+                <!-- card 1 (use uploaded image path) -->
+                <div class="relative overflow-hidden rounded-2xl shadow-sm">
+                    <img src="assets/unsplash_3oq5S2owDDc.png" alt="card image"
+                        class="w-full h-64 sm:h-72 md:h-80 lg:h-96 object-cover">
+                    <button class="btn btn-neutral bg-black/80 text-white absolute bottom-4 left-1/2 -translate-x-1/2
+               w-40 sm:w-48 md:w-60 py-2 rounded-md">
+                        Sweater
+                    </button>
+                </div>
+
+                <!-- card 2 -->
+                <div class="relative overflow-hidden rounded-2xl shadow-sm">
+                    <img src="assets/unsplash_zDyJOj8ZXG0.png" alt="card image"
+                        class="w-full h-64 sm:h-72 md:h-80 lg:h-96 object-cover">
+                    <button class="btn btn-neutral bg-black/80 text-white absolute bottom-4 left-1/2 -translate-x-1/2
+               w-40 sm:w-48 md:w-60 py-2 rounded-md">
+                        Sweater
+                    </button>
+                </div>
+
+                <!-- card 3 -->
+                <div class="relative overflow-hidden rounded-2xl shadow-sm">
+                    <img src="assets/unsplash_chmE8NgEAnk.png" alt="card image"
+                        class="w-full h-64 sm:h-72 md:h-80 lg:h-96 object-cover">
+                    <button class="btn btn-neutral bg-black/80 text-white absolute bottom-4 left-1/2 -translate-x-1/2
+               w-40 sm:w-48 md:w-60 py-2 rounded-md">
+                        Sweater
+                    </button>
+                </div>
+
+            </div>
+        </div>
+
+       
+
+
+    </main>
+    <footer>
+
+    </footer>
+</body>
+
+</html>
